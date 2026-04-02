@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Navbar</title>
+    <!-- <link rel="stylesheet" href="style.css" /> -->
+    <style>
+      .navbar {
+        background-color: #454545;
+        padding: 10px;
+      }
+      .navbar ul {
+        list-style-type: none;
+        padding: 0;
+        margin: 0;
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+      }
+      .navbar a {
+        text-decoration: none;
+        color: bisque;
+        padding: 10px;
+        display: block;
+      }
+      .dropdown {
+        position: relative;
+      }
+      .dropdown-content {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        background-color: chocolate;
+        min-width: 150px;
+        box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+        border-radius: 4px;
+        z-index: 10;
+      }
+      .dropdown-content a {
+        display: block;
+        color: #fff;
+        padding: 8px 12px;
+        text-decoration: none;
+      }
+      .dropdown-content a:hover {
+        background-color: #5b2d0c;
+      }
+      .dropdown:hover .dropdown-content {
+        display: block;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="logo">MyLogo</div>
+    <nav class="navbar">
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li class="dropdown">
+          <a href="#">About</a>
+          <div class="dropdown-content">
+            <a href="#">Services</a>
+            <a href="#">Contact</a>
+            <a href="#">Team</a>
+          </div>
+        </li>
+        <li><a href="#">Products</a></li>
+        <li><button class="btn">Login</button></li>
+      </ul>
+    </nav>
+  </body>
+</html>
